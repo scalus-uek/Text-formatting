@@ -1,0 +1,51 @@
+{
+  "ticket_id": "8904-ACELA-2150-XJ",
+  "carrier": "Amtrak",
+  "booking_status": "CONFIRMED",
+  "train_details": {
+    "train_number": 2150,
+    "train_name": "Acela Express",
+    "travel_class": "Business"
+  },
+  "passenger": {
+    "first_name": "Sarah",
+    "last_name": "Connor",
+    "loyalty_member_id": null,
+    "age_category": "Adult"
+  },
+  "itinerary": {
+    "origin": {
+      "station_code": "BOS",
+      "station_name": "Boston South Station",
+      "departure_time": "2025-12-15T08:15:00-05:00"
+    },
+    "destination": {
+      "station_code": "NYP",
+      "station_name": "New York Penn Station",
+      "arrival_time": "2025-12-15T12:05:00-05:00"
+    }
+  },
+  "seat_assignment": {
+    "assigned": true,
+    "car": 4,
+    "seat": "12A",
+    "type": "Window"
+  },
+  "fare_breakdown": {
+    "base_price": 145.50,
+    "currency": "USD",
+    "taxes_fees": 12.00,
+    "total_paid": 157.50
+  },
+  "policies": {
+    "is_refundable": false,
+    "allows_pets": true,
+    "baggage_limit": 2
+  },
+  "amenities": [
+    "Free Wi-Fi",
+    "Power Outlets",
+    "Café Car Access",
+    "Quiet Car"
+  ]
+}

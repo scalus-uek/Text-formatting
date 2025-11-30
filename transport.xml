@@ -1,0 +1,20 @@
+<transports>
+	<transport type="car" public="false">
+        <color>Red</color>
+        <maxSpeed unit="km/h">500</maxSpeed>
+        <brand>Fiat</brand>
+        <wheelCount>4</wheelCount>
+    </transport>
+    <transport type="train" public="true">
+        <color>Gray</color>
+        <maxSpeed unit="km/h">1000</maxSpeed>
+        <brand>Pendolino</brand>
+        <wheelCount>100</wheelCount>
+    </transport>
+    <transport type="teleportation" public="false">
+        <color>Transparent</color>
+        <maxSpeed unit="km/h">inf</maxSpeed>
+        <brand>Google</brand>
+        <wheelCount>0</wheelCount>
+    </transport>
+</transports>
